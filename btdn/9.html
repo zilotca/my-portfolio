@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="9.css">
+</head>
+<body>
+    <script src="9.js"> </script>
+
+    <div class="container">
+        <h2>Enter Your Information</h2>
+        <form id="userForm">
+            <div class="input-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <button type="submit" id="submitBtn">Submit</button>
+        </form>
+
+        <hr>
+
+        <div id="displayArea">
+            <h3>Stored Information:</h3>
+            <p><strong>Name:</strong> <span id="displayName">...</span></p>
+            <p><strong>Email:</strong> <span id="displayEmail">...</span></p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+.container {
+    display: grid;
+    grid-template-columns: 100px auto;
+    background-color: #3e2723;
+    padding: 10px;
+    border-radius: 16px;
+    column-gap: 15px;
+    row-gap: 5px;
+}
+
+.item {
+    background-color: #80cbc4;
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+    border: 1px solid #fff;
+}
+
+
+div {
+    color: #fff;
+}
+
+.item1,
+.item6,
+.item8 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindX Cinema - Đăng nhập & Đăng ký</title>
+    
+    <link rel="stylesheet" href="12.css">
+</head>
+<body>
+
+    <div class="background">
+        <div class="overlay"></div>
+    </div>
+
+    <div class="login-container">
+        
+        <div id="login-form" class="form-box">
+            <h1>Đăng nhập</h1>
+            <form id="auth-login-form">
+                <div class="form-control">
+                    <input type="text" id="login-username" placeholder="Username">
+                    <small class="error-msg"></small>
+                </div>
+                
+                <div class="form-control">
+                    <input type="password" id="login-password" placeholder="Mật khẩu">
+                    <small class="error-msg"></small>
+                </div>
+
+                <button type="submit" class="btn-primary">Đăng nhập</button>
+
+                <div class="form-help">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Ghi nhớ tôi</label>
+                    </div>
+                    <a href="#">Bạn cần trợ giúp?</a>
+                </div>
+            </form>
+            <div class="form-footer">
+                <p>Bạn mới tham gia MindX Cinema? <a href="#" id="show-signup">Đăng ký ngay</a>.</p>
+            </div>
+        </div>
+
+        <div id="signup-form" class="form-box" style="display: none;">
+            <h1>Đăng ký</h1>
+            <form id="register-form">
+                <div class="form-control">
+                    <input type="text" id="signup-username" placeholder="Username">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-control">
+                    <input type="text" id="signup-email" placeholder="Email">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-control">
+                    <input type="password" id="signup-password" placeholder="Mật khẩu">
+                    <small class="error-msg"></small>
+                </div>
+
+                <div class="form-control">
+                    <input type="password" id="signup-verify-password" placeholder="Xác nhận mật khẩu">
+                    <small class="error-msg"></small>
+                </div>
+
+                <button type="submit" class="btn-primary">Đăng ký</button>
+            </form>
+            <div class="form-footer">
+                <p>Đã có tài khoản? <a href="#" id="show-login">Đăng nhập ngay</a>.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="12.js"></script>
+</body>
+</html>

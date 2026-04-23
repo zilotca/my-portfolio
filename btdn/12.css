@@ -1,0 +1,24 @@
+.form-control {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.form-control input {
+    margin-bottom: 5px !important;
+}
+
+.error-msg {
+    color: #e87c03;
+    font-size: 13px;
+    display: none;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.form-control.error input {
+    border-bottom: 2px solid #e87c03;
+}
+
+.form-control.error .error-msg {
+    display: block;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindX Cinema - Đăng nhập</title>
+    <link rel="stylesheet" href="11.css">
+</head>
+<body>
+    <div class="background">
+        <div class="overlay"></div>
+    </div>
+
+    <div class="login-container">
+        <div id="login-form" class="form-box">
+            <h1>Sign In</h1>
+            <form>
+                <input type="text" placeholder="Username" required>
+                <input type="password" placeholder="Mật khẩu" required>
+                <button type="submit" class="btn-primary">Sign In</button>
+                <div class="form-help">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="#">Need help?</a>
+                </div>
+            </form>
+            <div class="form-footer">
+                <p>New to MindX Cinema <a href="#" id="show-signup">Sign up now!</a>.</p>
+            </div>
+        </div>
+
+        <div id="signup-form" class="form-box" style="display: none;">
+            <h1>Register</h1>
+            <form>
+                <input type="text" placeholder="Username" required>
+                <input type="password" placeholder="Mật khẩu" required>
+                <button type="submit" class="btn-primary">Register</button>
+            </form>
+            <div class="form-footer">
+                <p>already have an account? <a href="#" id="show-login">Sign up now!</a>.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="11.js"></script>
+</body>
+</html>
